@@ -12,4 +12,4 @@ Syftet är att visa grundläggande funktioner, manipulera DOM och eventhantering
 ## Installation
 1. Klona repositoryt till din dator:
 ```bash
-git clone https://github.com/ditt-användarnamn/ditt-repo.git
+git clone https://github.com/elro2506/miun.git
